@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # Applied Time-Series Econometrics
 ### Dynamic Relationships Between GDP, Population Growth & Renewable Energy
@@ -13,7 +13,7 @@
 ![Model](https://img.shields.io/badge/Model-VAR%281%29-0969da?style=flat-square)
 ![Period](https://img.shields.io/badge/Sample-1991--2025-6e7781?style=flat-square)
 
-</div>
+
 
 ---
 
